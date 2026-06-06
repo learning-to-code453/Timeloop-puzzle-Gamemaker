@@ -1,0 +1,50 @@
+{
+  "$GMProject":"v1",
+  "%Name":"Detective game",
+  "AudioGroups":[
+    {"$GMAudioGroup":"v1","%Name":"audiogroup_default","exportDir":"","name":"audiogroup_default","resourceType":"GMAudioGroup","resourceVersion":"2.0","targets":-1,},
+  ],
+  "configs":{
+    "children":[],
+    "name":"Default",
+  },
+  "defaultScriptType":1,
+  "Folders":[
+    {"$GMFolder":"","%Name":"Font","folderPath":"folders/Font.yy","name":"Font","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Objects","folderPath":"folders/Objects.yy","name":"Objects","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Rooms","folderPath":"folders/Rooms.yy","name":"Rooms","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Scripts","folderPath":"folders/Scripts.yy","name":"Scripts","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Sprites","folderPath":"folders/Sprites.yy","name":"Sprites","resourceType":"GMFolder","resourceVersion":"2.0",},
+  ],
+  "ForcedPrefabProjectReferences":[],
+  "IncludedFiles":[],
+  "isEcma":false,
+  "LibraryEmitters":[],
+  "MetaData":{
+    "IDEVersion":"2026.0.0.16",
+  },
+  "name":"Detective game",
+  "resources":[
+    {"id":{"name":"Text_box","path":"fonts/Text_box/Text_box.yy",},},
+    {"id":{"name":"Timer","path":"fonts/Timer/Timer.yy",},},
+    {"id":{"name":"HUD_obj","path":"objects/HUD_obj/HUD_obj.yy",},},
+    {"id":{"name":"NPC_obj","path":"objects/NPC_obj/NPC_obj.yy",},},
+    {"id":{"name":"Player_obj","path":"objects/Player_obj/Player_obj.yy",},},
+    {"id":{"name":"Textbox_obj","path":"objects/Textbox_obj/Textbox_obj.yy",},},
+    {"id":{"name":"Wall_obj","path":"objects/Wall_obj/Wall_obj.yy",},},
+    {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"id":{"name":"NPC_spr","path":"sprites/NPC_spr/NPC_spr.yy",},},
+    {"id":{"name":"Player_spr","path":"sprites/Player_spr/Player_spr.yy",},},
+    {"id":{"name":"Textbox_spr","path":"sprites/Textbox_spr/Textbox_spr.yy",},},
+    {"id":{"name":"Wall_spr","path":"sprites/Wall_spr/Wall_spr.yy",},},
+  ],
+  "resourceType":"GMProject",
+  "resourceVersion":"2.0",
+  "RoomOrderNodes":[
+    {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+  ],
+  "templateType":"game",
+  "TextureGroups":[
+    {"$GMTextureGroup":"","%Name":"Default","autocrop":true,"border":2,"compressFormat":"bz2","customOptions":"","directory":"","groupParent":null,"isScaled":true,"loadType":"default","mipsToGenerate":0,"name":"Default","resourceType":"GMTextureGroup","resourceVersion":"2.0","targets":-1,},
+  ],
+}
